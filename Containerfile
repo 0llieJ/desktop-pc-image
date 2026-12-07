@@ -6,6 +6,7 @@ COPY system_files /system_files
 # Base Image
 FROM ghcr.io/ublue-os/bazzite-nvidia-open:stable
 ## Other possible base images include:
+# FROM ghcr.io/ublue-os/bazzite-gnome-nvidia-open:stable # GNOME variant of Bazzite
 # FROM ghcr.io/ublue-os/bazzite:testing
 # FROM ghcr.io/ublue-os/aurora:stable
 # FROM ghcr.io/ublue-os/bluefin-nvidia-open:stable
