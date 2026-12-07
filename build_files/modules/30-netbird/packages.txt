@@ -1,0 +1,7 @@
+# NetBird: WireGuard mesh VPN for reaching the homelab (from NetBird's own repo)
+# -----------------------------------------------
+netbird             # VPN client and background daemon (netbird up / status)
+netbird-ui          # Desktop app with tray icon for connecting and switching profiles
+gtk4                # GUI toolkit the desktop app is drawn with
+webkitgtk6.0        # Web engine the desktop app renders its window in
+xdg-utils           # xdg-open: lets the app open login links in your browser

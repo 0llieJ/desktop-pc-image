@@ -1,0 +1,4 @@
+# Dux Modular Shell: the alternative niri shell to Noctalia
+# Needs quickshell from 10-niri installed first, so keep the 20- number.
+# -----------------------------------------------
+dms                 # Dux Modular Shell: bar, widgets, launcher, notifications + dms CLI

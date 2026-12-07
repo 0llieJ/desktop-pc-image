@@ -1,0 +1,4 @@
+# The netbird RPM's %post runs `netbird service install/start`, which needs a
+# running systemd and fails during an image build. Skip scriptlets and ship
+# the unit it would generate in files/ instead.
+--setopt=tsflags=noscripts

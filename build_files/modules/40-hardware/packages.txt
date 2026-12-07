@@ -1,0 +1,3 @@
+# Device support not already in Bazzite
+# -----------------------------------------------
+solaar              # Manager for Logitech wireless mice/keyboards (Unifying/Bolt); ships udev rules

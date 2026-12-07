@@ -1,0 +1,9 @@
+# niri desktop session + Noctalia shell (all from Fedora's own repos)
+# To leave niri out for now, also disable 20-dms (it needs quickshell from here):
+#   touch build_files/modules/10-niri/disabled build_files/modules/20-dms/disabled
+# -----------------------------------------------
+niri                # Scrollable-tiling Wayland window manager (compositor)
+xwayland-satellite  # Lets older X11 apps run under niri, which is Wayland-only
+quickshell          # Toolkit that Noctalia and DMS are built on
+noctalia            # Noctalia shell: bar, app launcher, notifications, lock screen
+matugen             # Generates Material You colour themes from your wallpaper
